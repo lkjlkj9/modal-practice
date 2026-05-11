@@ -5,11 +5,14 @@
   --cards-bg: white;
   --cards-img-b-r: 12px;
 
-  --btn-bg: Silver;
+
+  --btn-bg-2: Silver;
+  --btn-bg: SlateGray;
   --btn-price: SteelBlue;
   --btn-delete: Maroon;
   --btn-color: white;
   --btn-b-r: 5px;
+  --btn-bor: 1px solid silver;
 }
 
 body {
@@ -44,6 +47,9 @@ button {
     cursor: pointer;
     padding: 10px 14px;
     color: var(--btn-color);
+    border-radius: var(--btn-b-r);
+    border: var(--btn-bor);
+    background: var(--btn-bg-2);
 }
 
 .primary {

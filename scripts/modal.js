@@ -24,7 +24,7 @@ export function createModal({
               .map(
                 (button) => `
                 <button class = "${button.className || ""}"
-                button-data-id = '${button.id}'>${button.text}</button>
+                data-button-id ='${button.id}'>${button.text}</button>
                 `,
               )
               .join("")}
@@ -32,7 +32,6 @@ export function createModal({
     </div>;
 
 `;
-
 
 
 const closeBtn = modal.querySelector(".modal-close");
@@ -43,7 +42,7 @@ function open() {
   }, 0);
 }
 
-function closeMod() {
+function close() {
   modal.classList.remove("open");
 }
 
@@ -52,7 +51,7 @@ function destroy() {
 }
 
 closeBtn.addEventListener("click", () => {
-  closeMod();
+  close();
 
   setTimeout(() => {
     destroy();
@@ -62,7 +61,7 @@ closeBtn.addEventListener("click", () => {
 
 return {
     open,
-    closeMod,
+    close,
     destroy,
     element: modal
 };

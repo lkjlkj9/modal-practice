@@ -87,7 +87,7 @@ document.addEventListener("click", async (event) => {
 
         const btnId = btn.dataset.buttonId;
 
-        modal.closeMod();
+        modal.close();
 
         setTimeout(() => {
           modal.destroy();
